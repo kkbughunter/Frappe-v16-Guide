@@ -53,7 +53,9 @@ su - frappe
 # Step 2 - Configure Pending Packages
 
 If any package installation was interrupted, configure them.
-
+```bash
+sudo apt install mariadb-server mariadb-client galera-4
+```
 ```bash
 sudo dpkg --configure -a
 ```
